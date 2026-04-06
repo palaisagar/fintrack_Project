@@ -1,0 +1,40 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.75);
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.modal {
+  background: var(--bg2);
+  border: 1px solid var(--border2);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  width: 440px;
+  max-width: 100%;
+}
+.modal h3 { font-size: 17px; font-weight: 700; margin-bottom: 20px; }
+
+.row { margin-bottom: 14px; display: flex; flex-direction: column; gap: 5px; }
+.row label { font-size: 12px; color: var(--text3); }
+.row input, .row select {
+  background: var(--bg3);
+  border: 1px solid var(--border2);
+  color: var(--text);
+  font-size: 13px;
+  padding: 9px 12px;
+  border-radius: var(--radius);
+  outline: none;
+  width: 100%;
+  transition: border-color 0.2s;
+}
+.row input:focus, .row select:focus { border-color: var(--green); }
+
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+.error { font-size: 12px; color: var(--red); margin-bottom: 12px; }
+
+.actions { display: flex; gap: 10px; margin-top: 20px; }
